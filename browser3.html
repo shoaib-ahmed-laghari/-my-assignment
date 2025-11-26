@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Password Strength Checker</title>
+</head>
+
+<body>
+
+<h2>Password Strength Check</h2>
+
+Password: <input type="password" id="pass">
+<br><br>
+
+<button onclick="checkPassword()">Check Karein</button>
+
+<p id="result"></p>
+
+<script>
+function checkPassword() {
+    let pass = document.getElementById('pass').value;
+
+    if (pass.length >= 8) {
+        document.getElementById('result').innerText = "Password Strong hai.";
+    } else {
+        document.getElementById('result').innerText = "Password Weak hai.";
+    }
+}
+</script>
+
+</body>
+</html>

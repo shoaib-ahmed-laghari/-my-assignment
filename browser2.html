@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Vowel ya Consonant</title>
+</head>
+
+<body>
+
+<h2>Vowel ya Consonant Check Karein</h2>
+
+Letter: <input type="text" id="ch" maxlength="1">
+<br><br>
+
+<button onclick="checkLetter()">Check Karein</button>
+
+<p id="result"></p>
+
+<script>
+function checkLetter() {
+    let c = document.getElementById('ch').value.toLowerCase();
+
+    if (c.length !== 1 || !isNaN(c)) {
+        document.getElementById('result').innerText = "Sirf ek alphabet likhein.";
+        return;
+    }
+
+    if (c === 'a' || c === 'e' || c === 'i' || c === 'o' || c === 'u') {
+        document.getElementById('result').innerText = "Yeh Vowel hai.";
+    } else {
+        document.getElementById('result').innerText = "Yeh Consonant hai.";
+    }
+}
+</script>
+
+</body>
+</html>

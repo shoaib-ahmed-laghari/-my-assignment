@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Bada Number Check</title>
+</head>
+
+<body>
+<h2>Sab se bada number maloom karein</h2>
+
+Number 1: <input type="number" id="n1"><br><br>
+Number 2: <input type="number" id="n2"><br><br>
+Number 3: <input type="number" id="n3"><br><br>
+
+<button onclick="findBiggest()">Check Karein</button>
+
+<p id="result"></p>
+
+<script>
+function findBiggest() {
+    let a = Number(document.getElementById('n1').value);
+    let b = Number(document.getElementById('n2').value);
+    let c = Number(document.getElementById('n3').value);
+
+    if (isNaN(a) || isNaN(b) || isNaN(c)) {
+        document.getElementById('result').innerText = "Sahih numbers likhein.";
+        return;
+    }
+
+    if (a >= b && a >= c) {
+        document.getElementById('result').innerText = "Sab se bada number: A";
+    } else if (b >= a && b >= c) {
+        document.getElementById('result').innerText = "Sab se bada number: B";
+    } else {
+        document.getElementById('result').innerText = "Sab se bada number: C";
+    }
+}
+</script>
+
+</body>
+</html>

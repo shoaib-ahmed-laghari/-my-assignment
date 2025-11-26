@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Divisible Checker</title>
+</head>
+
+<body>
+
+<h2>Divisible by 5 and/or 3 Check</h2>
+
+Number: <input type="number" id="num">
+<br><br>
+
+<button onclick="checkDivisible()">Check Karein</button>
+
+<p id="result"></p>
+
+<script>
+function checkDivisible() {
+    let num = Number(document.getElementById('num').value);
+
+    if (isNaN(num)) {
+        document.getElementById('result').innerText = "Sahih number likhein.";
+        return;
+    }
+
+    if (num % 5 === 0 && num % 3 === 0) {
+        document.getElementById('result').innerText = "Number 5 aur 3 dono se divisible hai.";
+    } else if (num % 5 === 0) {
+        document.getElementById('result').innerText = "Number sirf 5 se divisible hai.";
+    } else if (num % 3 === 0) {
+        document.getElementById('result').innerText = "Number sirf 3 se divisible hai.";
+    } else {
+        document.getElementById('result').innerText = "Number na 5 se divisible hai na 3 se.";
+    }
+}
+</script>
+
+</body>
+</html>

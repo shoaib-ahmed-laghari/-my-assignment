@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>Temperature Checker</title>
+</head>
+
+<body>
+
+<h2>Temperature Checker</h2>
+
+Temperature: <input type="number" id="temp">
+<br><br>
+
+<button onclick="checkTemp()">Check Karein</button>
+
+<p id="result"></p>
+
+<script>
+function checkTemp() {
+    let temp = Number(document.getElementById('temp').value);
+
+    if (isNaN(temp)) {
+        document.getElementById('result').innerText = "Sahih temperature likhein.";
+        return;
+    }
+
+    if (temp >= 40) {
+        document.getElementById('result').innerText = "Bahut ziada garmi hai.";
+    } else if (temp >= 30) {
+        document.getElementById('result').innerText = "Garmi hai.";
+    } else if (temp >= 20) {
+        document.getElementById('result').innerText = "Mausam normal hai.";
+    } else if (temp >= 10) {
+        document.getElementById('result').innerText = "Thand hai.";
+    } else {
+        document.getElementById('result').innerText = "Bahut ziada thand hai.";
+    }
+}
+</script>
+
+</body>
+</html>

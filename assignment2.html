@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Even / Odd Checker</h2>
+<!-- User number likhega -->
+<p>Number likhein:</p>
+<input id="num" type="number">
+<br><br>
+<!-- Button jise click par result show hoga -->
+<button onclick="checkEvenOdd()">Check</button>
+<h3>Result:</h3>
+<div id="result"></div>
+<script>
+// Yeh function button click par chalega
+function checkEvenOdd() {
+// User ka input le rahe hain
+let n = document.getElementById("num").value;
+// Input ko number me convert kar rahe hain
+let num = Number(n);
+// Roman Urdu: Check kar rahe hain ke input number hai ya nahi
+
+if (isNaN(num)) {
+document.getElementById("result").innerHTML = "Sahih number daakhil karein.";
+} else {
+// Roman Urdu: Ab number even hai ya odd check kar rahe hain
+if (num % 2 === 0) {
+document.getElementById("result").innerHTML = "Number Even hai.";
+} else {
+document.getElementById("result").innerHTML = "Number Odd hai.";
+}
+}
+}
+</script>
+</body>
+</html>
